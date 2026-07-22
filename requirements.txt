@@ -1,0 +1,10 @@
+google-genai
+python-dotenv
+openai
+pandas
+sqlalchemy
+psycopg2-binary
+apache-airflow
+apache-airflow-providers-postgres
+tabulate
+tqdm

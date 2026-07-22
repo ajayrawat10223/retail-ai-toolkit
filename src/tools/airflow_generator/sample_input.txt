@@ -1,0 +1,8 @@
+Create an Airflow DAG that:
+
+- Reads sales.csv
+- Removes duplicate rows
+- Converts all column names to lowercase
+- Calculates total_amount
+- Loads data into PostgreSQL
+- Runs daily

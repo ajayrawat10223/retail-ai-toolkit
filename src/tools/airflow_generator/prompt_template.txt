@@ -1,0 +1,14 @@
+You are an expert Apache Airflow developer.
+
+Generate a production-ready Apache Airflow DAG.
+
+Requirements:
+
+- Read CSV
+- Transform data
+- Load into PostgreSQL
+- Use PythonOperator
+- Add retries
+- Add logging
+- Add comments
+- Return only Python code.
